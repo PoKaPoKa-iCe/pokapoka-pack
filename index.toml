@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "a1fa259a29ac51519dc43697343fa95a788bd55db0e5919fbe90a747ed5fe246"
+hash = "ab0a289cf441c06caf3a01a7811120e84a59e1066263faf6200cb96418223ab3"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -447,8 +447,8 @@ hash = "14573c7774aedc66e4a54cf656b9bf551ddd98ac67534112609e8a88f712f1f1"
 metafile = true
 
 [[files]]
-file = "mods/beatlamp-1.3.0+26.3.jar"
-hash = "e4ad756a4811b7b2a61a340590532916daeba1e243627d6f912c33cc1d7bb2b8"
+file = "mods/beatlamp-1.3.1+26.3.jar"
+hash = "56c98687d66635fc4d743d0fba4919ace3d5c010e87dbb7ed2716aed1a7afb52"
 
 [[files]]
 file = "mods/bettermounthud-1.3.1.jar.pw.toml"
@@ -641,6 +641,10 @@ hash = "5382c731384bd0aca4f2da3b7bddb332cf82ad40c3ef5d1f94204313e5010328"
 [[files]]
 file = "mods/pokapoka-casino-1.0.0-26.3-pkp23.jar"
 hash = "5e56a7a53f50a4a8e9a140bb1c3da7c9f11536f729839465b71fd2cd51208a59"
+
+[[files]]
+file = "mods/pokapoka-discspeaker-0.1.0+26.3.jar"
+hash = "a39f3ce91998ef31064507871a46a899fe3365fab33a8a1a309fd1c5b3b22731"
 
 [[files]]
 file = "mods/pokapoka-foodbuff-0.1.0.jar"
