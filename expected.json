@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-11-29T21:01:57+09:00",
+    "generated":  "2026-11-30T05:04:15+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -119,7 +119,7 @@
                      "id":  "dungeonparty",
                      "version":  "0.2.0+26.3",
                      "name":  "Party Challenges",
-                     "file":  "dungeonparty-0.2.0+26.3.jar"
+                     "file":  "dungeonparty-0.2.0+26.3-9fd73c7.jar"
                  },
                  {
                      "id":  "durabilitytooltip",
@@ -339,9 +339,9 @@
                  },
                  {
                      "id":  "pokapoka_casino",
-                     "version":  "1.0.0-26.3-pkp24",
+                     "version":  "1.0.0-26.3-pkp25",
                      "name":  "PoKaPoKa Casino (Chips Casino + Guaranteed Profit)",
-                     "file":  "pokapoka-casino-1.0.0-26.3-pkp24.jar"
+                     "file":  "pokapoka-casino-1.0.0-26.3-pkp25.jar"
                  },
                  {
                      "id":  "pokapoka_discspeaker",
@@ -381,9 +381,9 @@
                  },
                  {
                      "id":  "pokapoka_points_client",
-                     "version":  "0.2.5",
+                     "version":  "0.2.6",
                      "name":  "PoKaPoKa Points Client",
-                     "file":  "pokapoka-points-client-0.2.5.jar"
+                     "file":  "pokapoka-points-client-0.2.6.jar"
                  },
                  {
                      "id":  "pokapoka_rest",
@@ -405,9 +405,9 @@
                  },
                  {
                      "id":  "pokapoka_treasure",
-                     "version":  "0.1.0+26.3",
+                     "version":  "0.1.1+26.3",
                      "name":  "PoKaPoKa Treasure",
-                     "file":  "pokapoka-treasure-0.1.0+26.3.jar"
+                     "file":  "pokapoka-treasure-0.1.1+26.3.jar"
                  },
                  {
                      "id":  "pokapoka_vtrade",

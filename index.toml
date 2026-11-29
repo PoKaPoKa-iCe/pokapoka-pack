@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "a3e50eb8f266e953330e5d3115f08978ffca50428dcf4f8e121f38ad7750201a"
+hash = "fd969ab1485dafd87826106516c94f51c8c62b1650446fa25df1e75f2a3054aa"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -496,8 +496,8 @@ hash = "22495aebcda4e8f3d7bf4276dcd50bff8a47d6e25ca760406c0c4b39d4f03aeb"
 metafile = true
 
 [[files]]
-file = "mods/dungeonparty-0.2.0+26.3.jar"
-hash = "d17329301a8e39f161abd1cf2574a01281406e9c21f898b5161e907508e8fbb4"
+file = "mods/dungeonparty-0.2.0+26.3-9fd73c7.jar"
+hash = "7a439240fad93c5e086fb6407d9bfb7dba43548303af8158fcec173dda6a27c1"
 
 [[files]]
 file = "mods/durabilitytooltip-1.2.0a-fabric-mc26.3.jar.pw.toml"
@@ -643,8 +643,8 @@ file = "mods/pokapoka-bank-client-0.1.0.jar"
 hash = "5382c731384bd0aca4f2da3b7bddb332cf82ad40c3ef5d1f94204313e5010328"
 
 [[files]]
-file = "mods/pokapoka-casino-1.0.0-26.3-pkp24.jar"
-hash = "b4702a501ffb273bba7d21a3c3a89bfa9af68ff59e5a0b48169a8cb4cf8dade8"
+file = "mods/pokapoka-casino-1.0.0-26.3-pkp25.jar"
+hash = "88314b7d069611cb0cae7a3b1a5473dbe98ccf94857d5246f87ff04d3ac27cfd"
 
 [[files]]
 file = "mods/pokapoka-discspeaker-0.1.0+26.3.jar"
@@ -671,8 +671,8 @@ file = "mods/pokapoka-phononslots-0.1.0.jar"
 hash = "90dcdd07c046b1ad0370b168f210597ef262fb2cca26ae50bea86ec55cf8f3a1"
 
 [[files]]
-file = "mods/pokapoka-points-client-0.2.5.jar"
-hash = "ab463f82cee034665a4f621f883a953bb7964e049c30846c0f615947c57afc9b"
+file = "mods/pokapoka-points-client-0.2.6.jar"
+hash = "37d237046ffc5a08eb09085e377a1c384cb945ca9a14af17230767fbf394c0ad"
 
 [[files]]
 file = "mods/pokapoka-rest-0.1.0+26.3.jar"
@@ -687,8 +687,8 @@ file = "mods/pokapoka-rumlook-0.1.0-26.3.jar"
 hash = "8244c887d6d194ca530b0255814d263aa39c0f64eed1db1887aeff9b9e737c35"
 
 [[files]]
-file = "mods/pokapoka-treasure-0.1.0+26.3.jar"
-hash = "4f1fc098463b53f80991c8b013196c29b53d47a37e7262d22ae22114b392cfe1"
+file = "mods/pokapoka-treasure-0.1.1+26.3.jar"
+hash = "9b4803335bf91d52ad736cc0004985e32934f210bd7fda515b2257b8efd6fb14"
 
 [[files]]
 file = "mods/pokapoka-vtrade-0.1.3.jar"
