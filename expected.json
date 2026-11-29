@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-11-29T05:04:08+09:00",
+    "generated":  "2026-11-29T21:01:57+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -114,6 +114,12 @@
                      "version":  "0.6.3",
                      "name":  "Drip Sounds",
                      "file":  "Drip Sounds-0.6.3+26.3-Fabric.jar"
+                 },
+                 {
+                     "id":  "dungeonparty",
+                     "version":  "0.2.0+26.3",
+                     "name":  "Party Challenges",
+                     "file":  "dungeonparty-0.2.0+26.3.jar"
                  },
                  {
                      "id":  "durabilitytooltip",
@@ -333,15 +339,21 @@
                  },
                  {
                      "id":  "pokapoka_casino",
-                     "version":  "1.0.0-26.3-pkp23",
+                     "version":  "1.0.0-26.3-pkp24",
                      "name":  "PoKaPoKa Casino (Chips Casino + Guaranteed Profit)",
-                     "file":  "pokapoka-casino-1.0.0-26.3-pkp23.jar"
+                     "file":  "pokapoka-casino-1.0.0-26.3-pkp24.jar"
                  },
                  {
                      "id":  "pokapoka_discspeaker",
                      "version":  "0.1.0+26.3",
                      "name":  "DiscSpeaker",
                      "file":  "pokapoka-discspeaker-0.1.0+26.3.jar"
+                 },
+                 {
+                     "id":  "pokapoka_dungeonfood",
+                     "version":  "0.2.0+26.3",
+                     "name":  "PoKaPoKa Dungeonfood",
+                     "file":  "pokapoka-dungeonfood-0.2.0+26.3.jar"
                  },
                  {
                      "id":  "pokapoka_foodbuff",
@@ -369,9 +381,15 @@
                  },
                  {
                      "id":  "pokapoka_points_client",
-                     "version":  "0.2.3",
+                     "version":  "0.2.5",
                      "name":  "PoKaPoKa Points Client",
-                     "file":  "pokapoka-points-client-0.2.3.jar"
+                     "file":  "pokapoka-points-client-0.2.5.jar"
+                 },
+                 {
+                     "id":  "pokapoka_rest",
+                     "version":  "0.1.0+26.3",
+                     "name":  "PoKaPoKa Rest",
+                     "file":  "pokapoka-rest-0.1.0+26.3.jar"
                  },
                  {
                      "id":  "pokapoka_rewards_client",
@@ -384,6 +402,12 @@
                      "version":  "0.1.0+26.3",
                      "name":  "PoKaPoKa Rum Look",
                      "file":  "pokapoka-rumlook-0.1.0-26.3.jar"
+                 },
+                 {
+                     "id":  "pokapoka_treasure",
+                     "version":  "0.1.0+26.3",
+                     "name":  "PoKaPoKa Treasure",
+                     "file":  "pokapoka-treasure-0.1.0+26.3.jar"
                  },
                  {
                      "id":  "pokapoka_vtrade",
@@ -486,6 +510,12 @@
                      "version":  "2.2",
                      "name":  "TastyVanilla",
                      "file":  "Tasty Vanilla-2.2-26.3.jar"
+                 },
+                 {
+                     "id":  "technomodel",
+                     "version":  "1.0.11",
+                     "name":  "technomodel",
+                     "file":  "technomodel-1.0.11.jar"
                  },
                  {
                      "id":  "trade_cycling",

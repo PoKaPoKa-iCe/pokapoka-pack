@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "ab0a289cf441c06caf3a01a7811120e84a59e1066263faf6200cb96418223ab3"
+hash = "a3e50eb8f266e953330e5d3115f08978ffca50428dcf4f8e121f38ad7750201a"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -496,6 +496,10 @@ hash = "22495aebcda4e8f3d7bf4276dcd50bff8a47d6e25ca760406c0c4b39d4f03aeb"
 metafile = true
 
 [[files]]
+file = "mods/dungeonparty-0.2.0+26.3.jar"
+hash = "d17329301a8e39f161abd1cf2574a01281406e9c21f898b5161e907508e8fbb4"
+
+[[files]]
 file = "mods/durabilitytooltip-1.2.0a-fabric-mc26.3.jar.pw.toml"
 hash = "616cef4509c7ed76eb0c131fb0700a55252d0d6638705ddd0958088c1a7d9aca"
 metafile = true
@@ -639,12 +643,16 @@ file = "mods/pokapoka-bank-client-0.1.0.jar"
 hash = "5382c731384bd0aca4f2da3b7bddb332cf82ad40c3ef5d1f94204313e5010328"
 
 [[files]]
-file = "mods/pokapoka-casino-1.0.0-26.3-pkp23.jar"
-hash = "5e56a7a53f50a4a8e9a140bb1c3da7c9f11536f729839465b71fd2cd51208a59"
+file = "mods/pokapoka-casino-1.0.0-26.3-pkp24.jar"
+hash = "b4702a501ffb273bba7d21a3c3a89bfa9af68ff59e5a0b48169a8cb4cf8dade8"
 
 [[files]]
 file = "mods/pokapoka-discspeaker-0.1.0+26.3.jar"
 hash = "a39f3ce91998ef31064507871a46a899fe3365fab33a8a1a309fd1c5b3b22731"
+
+[[files]]
+file = "mods/pokapoka-dungeonfood-0.2.0+26.3.jar"
+hash = "b9dbcdf905dd1f4308a543f19e6630109a5757d2c7d8a2d9c2a854027c2edf13"
 
 [[files]]
 file = "mods/pokapoka-foodbuff-0.1.0.jar"
@@ -663,8 +671,12 @@ file = "mods/pokapoka-phononslots-0.1.0.jar"
 hash = "90dcdd07c046b1ad0370b168f210597ef262fb2cca26ae50bea86ec55cf8f3a1"
 
 [[files]]
-file = "mods/pokapoka-points-client-0.2.3.jar"
-hash = "cf92e0b42c931aafeab5a27521925307661d2359aa6c09322c9818d471255aff"
+file = "mods/pokapoka-points-client-0.2.5.jar"
+hash = "ab463f82cee034665a4f621f883a953bb7964e049c30846c0f615947c57afc9b"
+
+[[files]]
+file = "mods/pokapoka-rest-0.1.0+26.3.jar"
+hash = "a45ab6532c7d2c8933f552f8d54f4ccc04068d7df2b9a918b6e55a9dfc35026d"
 
 [[files]]
 file = "mods/pokapoka-rewards-client-0.2.3.jar"
@@ -673,6 +685,10 @@ hash = "65e0a4e0799882369246abbdb229572342ba6dd053272ce5a6999760c4c057c2"
 [[files]]
 file = "mods/pokapoka-rumlook-0.1.0-26.3.jar"
 hash = "8244c887d6d194ca530b0255814d263aa39c0f64eed1db1887aeff9b9e737c35"
+
+[[files]]
+file = "mods/pokapoka-treasure-0.1.0+26.3.jar"
+hash = "4f1fc098463b53f80991c8b013196c29b53d47a37e7262d22ae22114b392cfe1"
 
 [[files]]
 file = "mods/pokapoka-vtrade-0.1.3.jar"
@@ -730,6 +746,11 @@ metafile = true
 [[files]]
 file = "mods/switcher.jar"
 hash = "33784b724781adc43996e474edfe883bf37e63f0203ead4e728eb7401672bf99"
+
+[[files]]
+file = "mods/technomodel-1.0.11.jar.pw.toml"
+hash = "4f884fc6b0612d84719c1e6d654e2f5eba7a2382b039f22ebb60e659ac185413"
+metafile = true
 
 [[files]]
 file = "mods/trade-cycling-fabric-1.0.23+26.3.jar.pw.toml"
