@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "fd969ab1485dafd87826106516c94f51c8c62b1650446fa25df1e75f2a3054aa"
+hash = "e3601447afdf3a40e32fa694d1ef6f2f9b05c9c44c4ebac91afbafde387e27d9"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -496,8 +496,8 @@ hash = "22495aebcda4e8f3d7bf4276dcd50bff8a47d6e25ca760406c0c4b39d4f03aeb"
 metafile = true
 
 [[files]]
-file = "mods/dungeonparty-0.2.0+26.3-9fd73c7.jar"
-hash = "7a439240fad93c5e086fb6407d9bfb7dba43548303af8158fcec173dda6a27c1"
+file = "mods/dungeonparty-0.2.0+26.3-248fb3f.jar"
+hash = "f437794f6308734c31f43002bb354a60bd6a66c0ff6f066ff3be581d9642a9f7"
 
 [[files]]
 file = "mods/durabilitytooltip-1.2.0a-fabric-mc26.3.jar.pw.toml"
