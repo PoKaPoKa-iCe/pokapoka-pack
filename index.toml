@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "fedcce1fd5133e394ab6af1501e828084ee356f3f38a29899523a3448deebd52"
+hash = "661a90fe38815d6e7045d861678200d30fac370b20255f7b51f7d3cdc9f49710"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -659,8 +659,8 @@ file = "mods/pokapoka-foodbuff-0.1.0.jar"
 hash = "ff01ad911307032fdf3af261ad81bd6540dfa371464a61fe36a74d72101b4a94"
 
 [[files]]
-file = "mods/pokapoka-glamour-0.1.6.jar"
-hash = "c6ea5d4e35e6ce497d16493a217cd7773715a5ff88f27088eeb80443aaf54c60"
+file = "mods/pokapoka-glamour-0.1.8.jar"
+hash = "c41ef3de8c2b4cf714cdfd56d5247a0798b1c71d1d8efdb00647cd566fdd8cfb"
 
 [[files]]
 file = "mods/pokapoka-jukebox-0.1.0.jar"

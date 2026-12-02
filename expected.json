@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-01T23:13:50+09:00",
+    "generated":  "2026-12-02T23:37:18+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -363,9 +363,9 @@
                  },
                  {
                      "id":  "pokapoka_glamour",
-                     "version":  "0.1.6+26.3",
+                     "version":  "0.1.8+26.3",
                      "name":  "PoKaPoKa Glamour",
-                     "file":  "pokapoka-glamour-0.1.6.jar"
+                     "file":  "pokapoka-glamour-0.1.8.jar"
                  },
                  {
                      "id":  "pokapoka_jukebox",
