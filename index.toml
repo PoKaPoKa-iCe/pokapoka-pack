@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "661a90fe38815d6e7045d861678200d30fac370b20255f7b51f7d3cdc9f49710"
+hash = "ff61c0c69427817ae4eafb156d0ba9fa51a0d59a0a98ea0f8c88f0e485fab1be"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -639,12 +639,16 @@ hash = "0ea1bdd8f288907fa275ffee3edffd6ca68b7df23cdff870be3cb4575f536a36"
 metafile = true
 
 [[files]]
+file = "mods/pokapoka-arcade-0.1.0.jar"
+hash = "355304205d620b7d2aefc000d4bda30b010e70966b14b5fa687060edd167fbd6"
+
+[[files]]
 file = "mods/pokapoka-bank-client-0.1.0.jar"
 hash = "5382c731384bd0aca4f2da3b7bddb332cf82ad40c3ef5d1f94204313e5010328"
 
 [[files]]
-file = "mods/pokapoka-casino-1.0.0-26.3-pkp25.jar"
-hash = "88314b7d069611cb0cae7a3b1a5473dbe98ccf94857d5246f87ff04d3ac27cfd"
+file = "mods/pokapoka-casino-1.0.0-26.3-pkp26.jar"
+hash = "8a31c46a3949fb61537f98dc3c24da367ba436ad5fe148029b23daf869d18f98"
 
 [[files]]
 file = "mods/pokapoka-discspeaker-0.1.0+26.3.jar"
@@ -659,8 +663,8 @@ file = "mods/pokapoka-foodbuff-0.1.0.jar"
 hash = "ff01ad911307032fdf3af261ad81bd6540dfa371464a61fe36a74d72101b4a94"
 
 [[files]]
-file = "mods/pokapoka-glamour-0.1.8.jar"
-hash = "c41ef3de8c2b4cf714cdfd56d5247a0798b1c71d1d8efdb00647cd566fdd8cfb"
+file = "mods/pokapoka-glamour-0.1.9.jar"
+hash = "e3c8c1a563cb7e117bbb8dd905e8316c89fd63e2bc23e3ad705e001186507bd6"
 
 [[files]]
 file = "mods/pokapoka-jukebox-0.1.0.jar"

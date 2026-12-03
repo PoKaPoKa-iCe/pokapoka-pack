@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-02T23:37:18+09:00",
+    "generated":  "2026-12-04T08:38:23+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -332,6 +332,12 @@
                      "file":  "PlayerAnimationLibMerged-1.2.9+mc.26.3.jar"
                  },
                  {
+                     "id":  "pokapoka_arcade",
+                     "version":  "0.1.0",
+                     "name":  "TeToPoPo Arcade",
+                     "file":  "pokapoka-arcade-0.1.0.jar"
+                 },
+                 {
                      "id":  "pokapoka_bank_client",
                      "version":  "0.1.0",
                      "name":  "PoKaPoKa 貸付（画面）",
@@ -339,9 +345,9 @@
                  },
                  {
                      "id":  "pokapoka_casino",
-                     "version":  "1.0.0-26.3-pkp25",
+                     "version":  "1.0.0-26.3-pkp26",
                      "name":  "PoKaPoKa Casino (Chips Casino + Guaranteed Profit)",
-                     "file":  "pokapoka-casino-1.0.0-26.3-pkp25.jar"
+                     "file":  "pokapoka-casino-1.0.0-26.3-pkp26.jar"
                  },
                  {
                      "id":  "pokapoka_discspeaker",
@@ -363,9 +369,9 @@
                  },
                  {
                      "id":  "pokapoka_glamour",
-                     "version":  "0.1.8+26.3",
+                     "version":  "0.1.9+26.3",
                      "name":  "PoKaPoKa Glamour",
-                     "file":  "pokapoka-glamour-0.1.8.jar"
+                     "file":  "pokapoka-glamour-0.1.9.jar"
                  },
                  {
                      "id":  "pokapoka_jukebox",
