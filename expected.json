@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-04T22:27:27+09:00",
+    "generated":  "2026-12-05T05:06:57+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -119,7 +119,7 @@
                      "id":  "dungeonparty",
                      "version":  "0.2.0+26.3",
                      "name":  "Party Challenges",
-                     "file":  "dungeonparty-0.2.0+26.3-74cf9bf.jar"
+                     "file":  "dungeonparty-0.2.0+26.3-b8d2714.jar"
                  },
                  {
                      "id":  "durabilitytooltip",
