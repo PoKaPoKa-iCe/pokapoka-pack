@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "ff61c0c69427817ae4eafb156d0ba9fa51a0d59a0a98ea0f8c88f0e485fab1be"
+hash = "4f797388a76e77b1c4d4c5b2c6e76dd53582dc98bdf1f0ed238ca61995920057"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -496,8 +496,8 @@ hash = "22495aebcda4e8f3d7bf4276dcd50bff8a47d6e25ca760406c0c4b39d4f03aeb"
 metafile = true
 
 [[files]]
-file = "mods/dungeonparty-0.2.0+26.3-16feb98.jar"
-hash = "413c92b5823e55beeaaa508b486f8bda96750d3364ac53a2ec37e2029ba79c6a"
+file = "mods/dungeonparty-0.2.0+26.3-74cf9bf.jar"
+hash = "fd07f9337bf525631276b1a15a953845b6d83c5ed3b4b5f51d92dddb6d0d6735"
 
 [[files]]
 file = "mods/durabilitytooltip-1.2.0a-fabric-mc26.3.jar.pw.toml"
@@ -693,6 +693,10 @@ hash = "8244c887d6d194ca530b0255814d263aa39c0f64eed1db1887aeff9b9e737c35"
 [[files]]
 file = "mods/pokapoka-treasure-0.1.1+26.3.jar"
 hash = "9b4803335bf91d52ad736cc0004985e32934f210bd7fda515b2257b8efd6fb14"
+
+[[files]]
+file = "mods/pokapoka-vending-0.1.0.jar"
+hash = "12d92edc4cab123ff0902dac39485f9c8515cc3e75a5f0c21b7556b2b6cc2ace"
 
 [[files]]
 file = "mods/pokapoka-vtrade-0.1.3.jar"

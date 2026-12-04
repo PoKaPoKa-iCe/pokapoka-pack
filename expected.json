@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-04T08:38:23+09:00",
+    "generated":  "2026-12-04T14:16:41+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -119,7 +119,7 @@
                      "id":  "dungeonparty",
                      "version":  "0.2.0+26.3",
                      "name":  "Party Challenges",
-                     "file":  "dungeonparty-0.2.0+26.3-16feb98.jar"
+                     "file":  "dungeonparty-0.2.0+26.3-74cf9bf.jar"
                  },
                  {
                      "id":  "durabilitytooltip",
@@ -414,6 +414,12 @@
                      "version":  "0.1.1+26.3",
                      "name":  "PoKaPoKa Treasure",
                      "file":  "pokapoka-treasure-0.1.1+26.3.jar"
+                 },
+                 {
+                     "id":  "pokapoka_vending",
+                     "version":  "0.1.0+26.3",
+                     "name":  "PoKaPoKa 自動販売機",
+                     "file":  "pokapoka-vending-0.1.0.jar"
                  },
                  {
                      "id":  "pokapoka_vtrade",
