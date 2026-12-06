@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "8bee446390588c3eee8c7c8779f875408be5b995d0f5c347b471e51ad7558574"
+hash = "b761a7322351ee8d751a049fab020bdfbb595ffcc0ed3d0f4f2320af3369fec4"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -647,8 +647,8 @@ file = "mods/pokapoka-bank-client-0.1.0.jar"
 hash = "5382c731384bd0aca4f2da3b7bddb332cf82ad40c3ef5d1f94204313e5010328"
 
 [[files]]
-file = "mods/pokapoka-casino-1.0.0-26.3-pkp30.jar"
-hash = "e44fc89db0b1588db5f41ed6d2c1abe87a581be234cebf42a6e9652533fa2b0f"
+file = "mods/pokapoka-casino-1.0.0-26.3-pkp31.jar"
+hash = "d3596524299854488628e9dd3d56ba80f22288b3dbb797e3728f4d286ece9fc4"
 
 [[files]]
 file = "mods/pokapoka-discspeaker-0.1.0+26.3.jar"
