@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-06T16:17:51+09:00",
+    "generated":  "2026-12-06T23:07:27+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -345,9 +345,9 @@
                  },
                  {
                      "id":  "pokapoka_casino",
-                     "version":  "1.0.0-26.3-pkp32",
+                     "version":  "1.0.0-26.3-pkp34",
                      "name":  "PoKaPoKa Casino (Chips Casino + Guaranteed Profit)",
-                     "file":  "pokapoka-casino-1.0.0-26.3-pkp32.jar"
+                     "file":  "pokapoka-casino-1.0.0-26.3-pkp34.jar"
                  },
                  {
                      "id":  "pokapoka_discspeaker",
