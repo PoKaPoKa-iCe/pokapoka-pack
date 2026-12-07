@@ -640,7 +640,7 @@ metafile = true
 
 [[files]]
 file = "mods/pokapoka-arcade-0.1.0.jar"
-hash = "b33f0aa9d07f0cf630429713d559f0a754bebd3d13b3edfe464aa7a2cdf61dd6"
+hash = "51ea401c0d4362080fcdd23cb0fc100b41b2be420c318148429d24f9b07fbe67"
 
 [[files]]
 file = "mods/pokapoka-bank-client-0.1.0.jar"
