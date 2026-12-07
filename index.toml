@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "e471f45fb2c6be14e5fb8bf72a4f7b48825202409b7682acc9e98684fad14afa"
+hash = "6b5fa046e63c6c97c30c93cfc053e17bd235ecdfcbb0a1212786e3489708a4bf"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -496,8 +496,8 @@ hash = "22495aebcda4e8f3d7bf4276dcd50bff8a47d6e25ca760406c0c4b39d4f03aeb"
 metafile = true
 
 [[files]]
-file = "mods/dungeonparty-0.2.0+26.3-b8d2714.jar"
-hash = "cdc1a81dd8a322fa93bcbebae5667eb101169f94d4690e58429569e9d24ac8c8"
+file = "mods/dungeonparty-0.2.0+26.3-f621f35.jar"
+hash = "d698b101c3d57faaec6d9632c034010c22b973aab33b745e5d95bc05f6aa140d"
 
 [[files]]
 file = "mods/durabilitytooltip-1.2.0a-fabric-mc26.3.jar.pw.toml"
@@ -647,8 +647,8 @@ file = "mods/pokapoka-bank-client-0.1.0.jar"
 hash = "5382c731384bd0aca4f2da3b7bddb332cf82ad40c3ef5d1f94204313e5010328"
 
 [[files]]
-file = "mods/pokapoka-casino-1.0.0-26.3-pkp36.jar"
-hash = "f2af4ea03cfdc18d3efd09d74df0e4715c8e48893ff0fb79a89a674a49547c9e"
+file = "mods/pokapoka-casino-1.0.0-26.3-pkp37.jar"
+hash = "cbcfa281f79547a4664cf268a8f767107025eb0de36f5955774ba260f7f481a7"
 
 [[files]]
 file = "mods/pokapoka-discspeaker-0.1.0+26.3.jar"
