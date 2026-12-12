@@ -1,0 +1,12 @@
+{
+  "pack": {
+    "pack_format": 16,
+    "supported_formats": {
+      "min_inclusive": 4,
+      "max_inclusive": 999
+    },
+    "min_format": 4,
+    "max_format": 999,
+    "description": "§fPixlli に合わせたクリスマスのチェスト\n§8（12/24〜26 に自動で出る・自分専用）"
+  }
+}

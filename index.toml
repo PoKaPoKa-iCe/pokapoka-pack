@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "007765247829135679d073932934761f4bf1fe2f288125fec7aec04fad73d183"
+hash = "c2a49d2a6bae9e0f5829597b9321e1b9b47b435f27c8c83531ea51e03022d49f"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -691,6 +691,10 @@ file = "mods/pokapoka-rumlook-0.1.0-26.3.jar"
 hash = "8244c887d6d194ca530b0255814d263aa39c0f64eed1db1887aeff9b9e737c35"
 
 [[files]]
+file = "mods/pokapoka-snow-0.1.0.jar"
+hash = "14bb5152d4aff46b345c18e7b1904eee11a3b2a1f231f540b2207e054c4cac54"
+
+[[files]]
 file = "mods/pokapoka-treasure-0.1.1+26.3.jar"
 hash = "9b4803335bf91d52ad736cc0004985e32934f210bd7fda515b2257b8efd6fb14"
 
@@ -753,7 +757,7 @@ metafile = true
 
 [[files]]
 file = "mods/switcher.jar"
-hash = "33784b724781adc43996e474edfe883bf37e63f0203ead4e728eb7401672bf99"
+hash = "c3e54b8c1e7fbe2eb608c01c6c3e822c65a4ec462a9adf36d22ccb392ac0fa4f"
 
 [[files]]
 file = "mods/technomodel-1.0.11.jar.pw.toml"
@@ -814,6 +818,50 @@ metafile = true
 file = "resourcepacks/Pixlli V57 26.3-1.13 128x.zip.pw.toml"
 hash = "9ca4fd11b17679b2e78f664c6fceb3d481b0dfb8450b09cc0b2eb11195acbee9"
 metafile = true
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/assets/minecraft/textures/entity/chest/christmas.png"
+hash = "ae9b1589e7f6f6b90b6b8291e2467ebe4c479bd8960fa163f4ff6ba287fa354b"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/assets/minecraft/textures/entity/chest/christmas_left.png"
+hash = "ff973ee184f5a3a27e7a2a432dea891a43a78497ad0a29f8ec8325a416c4b0bb"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/assets/minecraft/textures/entity/chest/christmas_left_n.png"
+hash = "7df846ce42d67ee5b6dd9a3b6b7c2b3e65e1ab982bd0f4c11eccaad5200050a8"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/assets/minecraft/textures/entity/chest/christmas_left_s.png"
+hash = "2bb80822527534d71f106632434f2e7d4210c8514a3ebebd8e61118021f3146f"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/assets/minecraft/textures/entity/chest/christmas_n.png"
+hash = "c883bb9e79d95455aa0379acbf20d4addbf4e218dab080c5394e02375540a0f4"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/assets/minecraft/textures/entity/chest/christmas_right.png"
+hash = "11f117eb5952e2d11ee95184784cb03281b7267b0900bd31ba0d1fb41956a2a3"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/assets/minecraft/textures/entity/chest/christmas_right_n.png"
+hash = "3ab8176587591486531a3844dda95dde89788197af648c1634a3efcf55052a6d"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/assets/minecraft/textures/entity/chest/christmas_right_s.png"
+hash = "2a0c432372000d9253df79933024544c230720c92ca2a3348a62292fbd46f7db"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/assets/minecraft/textures/entity/chest/christmas_s.png"
+hash = "8aa27744a554176025952704e0e9aa2fca36439d6d0b567149680923861d65a6"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/pack.mcmeta"
+hash = "498fe05e61192e9ff13d994168b1901993209d059e891ada375a0ce0527724fc"
+
+[[files]]
+file = "resourcepacks/PoKaPoKa-Pixlliクリスマスチェスト/pack.png"
+hash = "668eb22180000ca6600b7fc92cbf7cbba0b9526d9aa452edf8d99c8aee4eeb44"
 
 [[files]]
 file = "resourcepacks/PoKaPoKa-logo/assets/minecraft/textures/gui/sprites/hud/experience_bar_background.png"
