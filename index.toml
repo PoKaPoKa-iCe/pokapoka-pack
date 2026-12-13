@@ -640,7 +640,7 @@ metafile = true
 
 [[files]]
 file = "mods/pokapoka-arcade-0.1.0.jar"
-hash = "622827f1291f880d70b0876ae28502731a21fb3bc8f4c96a43e1df3a9b3fcc77"
+hash = "e00b308221e0d329a67aaf6be8ae4b9ed3c9538775da8f974f44be9d3e4f262c"
 
 [[files]]
 file = "mods/pokapoka-bank-client-0.1.0.jar"
@@ -757,7 +757,7 @@ metafile = true
 
 [[files]]
 file = "mods/switcher.jar"
-hash = "c3e54b8c1e7fbe2eb608c01c6c3e822c65a4ec462a9adf36d22ccb392ac0fa4f"
+hash = "c9f814751caedb52fe8df5e1bef631598a618fcc4b71aa9e970fc07020788f0c"
 
 [[files]]
 file = "mods/technomodel-1.0.11.jar.pw.toml"
