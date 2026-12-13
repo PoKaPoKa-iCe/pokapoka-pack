@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "c2a49d2a6bae9e0f5829597b9321e1b9b47b435f27c8c83531ea51e03022d49f"
+hash = "22aa9f4be9e8023a1e586d08ac11500c2234895b2abeae1b04a762f2c5153fde"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -757,7 +757,7 @@ metafile = true
 
 [[files]]
 file = "mods/switcher.jar"
-hash = "c9f814751caedb52fe8df5e1bef631598a618fcc4b71aa9e970fc07020788f0c"
+hash = "3f2401149a0acae4ac24cf597dbfb285fd7efc605625d63a9cacd81fbfaab5d6"
 
 [[files]]
 file = "mods/technomodel-1.0.11.jar.pw.toml"
