@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "22aa9f4be9e8023a1e586d08ac11500c2234895b2abeae1b04a762f2c5153fde"
+hash = "a8df7a04973fb560109ccfabb8885149574390ac84a03e300b370d5560f96d2a"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -496,8 +496,8 @@ hash = "22495aebcda4e8f3d7bf4276dcd50bff8a47d6e25ca760406c0c4b39d4f03aeb"
 metafile = true
 
 [[files]]
-file = "mods/dungeonparty-0.2.0+26.3-f621f35.jar"
-hash = "d698b101c3d57faaec6d9632c034010c22b973aab33b745e5d95bc05f6aa140d"
+file = "mods/dungeonparty-0.2.0+26.3-7e9a8b1.jar"
+hash = "987fac089186ee957f19004947f2115b3eb41bd5134a94a1c9c24178133ddcd9"
 
 [[files]]
 file = "mods/durabilitytooltip-1.2.0a-fabric-mc26.3.jar.pw.toml"
@@ -640,7 +640,7 @@ metafile = true
 
 [[files]]
 file = "mods/pokapoka-arcade-0.1.0.jar"
-hash = "e00b308221e0d329a67aaf6be8ae4b9ed3c9538775da8f974f44be9d3e4f262c"
+hash = "099edb76ff99207bef84479fb7ffa593ffc19a53d07044f58e0ae4f2a41d2fef"
 
 [[files]]
 file = "mods/pokapoka-bank-client-0.1.0.jar"
@@ -655,8 +655,8 @@ file = "mods/pokapoka-discspeaker-0.1.0+26.3.jar"
 hash = "a39f3ce91998ef31064507871a46a899fe3365fab33a8a1a309fd1c5b3b22731"
 
 [[files]]
-file = "mods/pokapoka-dungeonfood-0.2.0+26.3.jar"
-hash = "b9dbcdf905dd1f4308a543f19e6630109a5757d2c7d8a2d9c2a854027c2edf13"
+file = "mods/pokapoka-dungeonfood-0.2.1+26.3.jar"
+hash = "8365476bec32ee9794b36f4cbefa0fa02a59673bc39a8e6dcf1d7c509ce879cc"
 
 [[files]]
 file = "mods/pokapoka-foodbuff-0.1.0.jar"
@@ -671,6 +671,10 @@ file = "mods/pokapoka-jukebox-0.1.0.jar"
 hash = "bad6b79f23ea15c87f474386136cec05da04835f06dc499f580aee64109317b7"
 
 [[files]]
+file = "mods/pokapoka-musicbuff-0.1.0+26.3-e6a607e.jar"
+hash = "200d9d50113bb8371389cbffcfe52ab218c7c106a4bf2fe030a6dee0901868dd"
+
+[[files]]
 file = "mods/pokapoka-phononslots-0.1.0.jar"
 hash = "90dcdd07c046b1ad0370b168f210597ef262fb2cca26ae50bea86ec55cf8f3a1"
 
@@ -679,8 +683,8 @@ file = "mods/pokapoka-points-client-0.2.6.jar"
 hash = "37d237046ffc5a08eb09085e377a1c384cb945ca9a14af17230767fbf394c0ad"
 
 [[files]]
-file = "mods/pokapoka-rest-0.1.0+26.3.jar"
-hash = "a45ab6532c7d2c8933f552f8d54f4ccc04068d7df2b9a918b6e55a9dfc35026d"
+file = "mods/pokapoka-rest-0.1.0+26.3-32ab7cb.jar"
+hash = "1cd9fa2664bd7d61d32859cb7ecdb1a241fd7ac2670a8299938c85b12bcc20fa"
 
 [[files]]
 file = "mods/pokapoka-rewards-client-0.2.3.jar"

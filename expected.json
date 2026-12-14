@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-14T05:05:01+09:00",
+    "generated":  "2026-12-15T05:07:14+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -119,7 +119,7 @@
                      "id":  "dungeonparty",
                      "version":  "0.2.0+26.3",
                      "name":  "Party Challenges",
-                     "file":  "dungeonparty-0.2.0+26.3-f621f35.jar"
+                     "file":  "dungeonparty-0.2.0+26.3-7e9a8b1.jar"
                  },
                  {
                      "id":  "durabilitytooltip",
@@ -357,9 +357,9 @@
                  },
                  {
                      "id":  "pokapoka_dungeonfood",
-                     "version":  "0.2.0+26.3",
+                     "version":  "0.2.1+26.3",
                      "name":  "PoKaPoKa Dungeonfood",
-                     "file":  "pokapoka-dungeonfood-0.2.0+26.3.jar"
+                     "file":  "pokapoka-dungeonfood-0.2.1+26.3.jar"
                  },
                  {
                      "id":  "pokapoka_foodbuff",
@@ -380,6 +380,12 @@
                      "file":  "pokapoka-jukebox-0.1.0.jar"
                  },
                  {
+                     "id":  "pokapoka_musicbuff",
+                     "version":  "0.1.0+26.3",
+                     "name":  "PoKaPoKa Music Buff",
+                     "file":  "pokapoka-musicbuff-0.1.0+26.3-e6a607e.jar"
+                 },
+                 {
                      "id":  "pokapoka_phononslots",
                      "version":  "0.1.0",
                      "name":  "PhononSlots",
@@ -395,7 +401,7 @@
                      "id":  "pokapoka_rest",
                      "version":  "0.1.0+26.3",
                      "name":  "PoKaPoKa Rest",
-                     "file":  "pokapoka-rest-0.1.0+26.3.jar"
+                     "file":  "pokapoka-rest-0.1.0+26.3-32ab7cb.jar"
                  },
                  {
                      "id":  "pokapoka_rewards_client",
