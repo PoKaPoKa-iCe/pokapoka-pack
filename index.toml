@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "a8df7a04973fb560109ccfabb8885149574390ac84a03e300b370d5560f96d2a"
+hash = "e99af570eb11b8c955598678e56daf92d05a6ea91f91c960d09dc4d6a99e2584"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -440,6 +440,10 @@ metafile = true
 file = "mods/appleskin-fabric-mc26.3-3.0.10.jar.pw.toml"
 hash = "fecae4ef5982067c6749bcd163572a5a5ff857e538abf0eddae8610c490a66f0"
 metafile = true
+
+[[files]]
+file = "mods/armourersworkshop-fabric-26.3-3.4.0-beta.3+26.3-e344b1a.jar"
+hash = "f1efd412075ea65af9ee4fd3e8cce33e58a7acf6c8581f760ba689488f296f45"
 
 [[files]]
 file = "mods/balm-fabric-26.3-26.3.0.3.jar.pw.toml"
@@ -647,8 +651,8 @@ file = "mods/pokapoka-bank-client-0.1.0.jar"
 hash = "5382c731384bd0aca4f2da3b7bddb332cf82ad40c3ef5d1f94204313e5010328"
 
 [[files]]
-file = "mods/pokapoka-casino-1.0.0-26.3-pkp39.jar"
-hash = "d6ad1712be8261498ec7041a2647106c50dffd479403e2ec4ea3972283f77eea"
+file = "mods/pokapoka-casino-1.0.0-26.3-pkp40.jar"
+hash = "ea82c5beba8455f7b8dc810f01fe46131662178f75a020065b0580d1238b3b5d"
 
 [[files]]
 file = "mods/pokapoka-discspeaker-0.1.0+26.3.jar"
@@ -761,7 +765,7 @@ metafile = true
 
 [[files]]
 file = "mods/switcher.jar"
-hash = "3f2401149a0acae4ac24cf597dbfb285fd7efc605625d63a9cacd81fbfaab5d6"
+hash = "b12be72de2c37efa30eb9f09c7f44073c58120748c06537186289ac06dd781b1"
 
 [[files]]
 file = "mods/technomodel-1.0.11.jar.pw.toml"
