@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "41ba29971bb75ef7ec6f030557f5c02b9b77d09610fb9c39fd3d9a636dd918a9"
+hash = "7842661875005855f801dd30e0cd4d39e27800f9f27c5aacd7164b9e211e37f6"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -679,8 +679,8 @@ file = "mods/pokapoka-musicbuff-0.1.0+26.3-e6a607e.jar"
 hash = "200d9d50113bb8371389cbffcfe52ab218c7c106a4bf2fe030a6dee0901868dd"
 
 [[files]]
-file = "mods/pokapoka-pachinko-0.1.2.jar"
-hash = "57da16ec4dfac0d8d990959ffda5339f7479a1936ab70ed269ecb149617c3729"
+file = "mods/pokapoka-pachinko-0.1.3.jar"
+hash = "42329ca288b6725849f39c86d1539fbe99c8bc30cce41bbbb76a6675673cbfd6"
 
 [[files]]
 file = "mods/pokapoka-phononslots-0.1.0.jar"
