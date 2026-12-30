@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-29T17:03:14+09:00",
+    "generated":  "2026-12-31T05:12:13+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -390,6 +390,12 @@
                      "version":  "0.1.0+26.3",
                      "name":  "PoKaPoKa Music Buff",
                      "file":  "pokapoka-musicbuff-0.1.0+26.3-e6a607e.jar"
+                 },
+                 {
+                     "id":  "pokapoka_newyear",
+                     "version":  "0.1.0+26.3",
+                     "name":  "PoKaPoKa New Year",
+                     "file":  "pokapoka-newyear-0.1.0+26.3.jar"
                  },
                  {
                      "id":  "pokapoka_pachinko",
