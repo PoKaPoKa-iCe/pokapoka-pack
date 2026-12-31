@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-31T17:04:55+09:00",
+    "generated":  "2026-12-31T19:02:45+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -399,9 +399,9 @@
                  },
                  {
                      "id":  "pokapoka_pachinko",
-                     "version":  "0.2.0",
+                     "version":  "0.2.1",
                      "name":  "PoKaPoKa Pachinko",
-                     "file":  "pokapoka-pachinko-0.2.0.jar"
+                     "file":  "pokapoka-pachinko-0.2.1.jar"
                  },
                  {
                      "id":  "pokapoka_pachinko_end",
