@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-31T19:02:45+09:00",
+    "generated":  "2027-01-01T17:02:36+09:00",
     "mods":  [
                  {
                      "id":  "afkcinematics",
@@ -125,7 +125,7 @@
                      "id":  "dungeonparty",
                      "version":  "0.2.0+26.3",
                      "name":  "Party Challenges",
-                     "file":  "dungeonparty-0.2.0+26.3-7e9a8b1.jar"
+                     "file":  "dungeonparty-0.2.0+26.3-c4a122b.jar"
                  },
                  {
                      "id":  "durabilitytooltip",
@@ -351,9 +351,9 @@
                  },
                  {
                      "id":  "pokapoka_casino",
-                     "version":  "1.0.0-26.3-pkp40",
+                     "version":  "1.0.0-26.3-pkp46",
                      "name":  "PoKaPoKa Casino (Chips Casino + Guaranteed Profit)",
-                     "file":  "pokapoka-casino-1.0.0-26.3-pkp40.jar"
+                     "file":  "pokapoka-casino-1.0.0-26.3-pkp46b.jar"
                  },
                  {
                      "id":  "pokapoka_discspeaker",
