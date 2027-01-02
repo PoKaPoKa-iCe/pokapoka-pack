@@ -319,7 +319,7 @@ hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
 file = "expected.json"
-hash = "defcd01855fcbe9aa4fbf58a7128ca30ea8fec51fb0243924b6f38e3094a659f"
+hash = "29d5ef7cdbd32cb2f5fee65e53bff798f501c64eb6953068a31992a944c7b404"
 
 [[files]]
 file = "journeymap/config/6.0/journeymap.minimap.config"
@@ -683,8 +683,8 @@ file = "mods/pokapoka-newyear-0.1.0+26.3.jar"
 hash = "035bf8c8846f0cae88c89373c46b241292094fd003110305f9715f51e8de7146"
 
 [[files]]
-file = "mods/pokapoka-pachinko-0.2.3.jar"
-hash = "53669442cb19186b2fee0571f771f4bec8ada94a0b301a8a5d98b972d8d5cfa5"
+file = "mods/pokapoka-pachinko-0.2.4.jar"
+hash = "0911ac5b15a729c03768a4af6e746d7598947b33c2d8ac5542c25e27db494144"
 
 [[files]]
 file = "mods/pokapoka-pachinko-end-0.2.0.jar"
